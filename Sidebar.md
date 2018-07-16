@@ -1,3 +1,3 @@
-Windows
-Linux
-Development
+Windows  
+Linux  
+Development  
